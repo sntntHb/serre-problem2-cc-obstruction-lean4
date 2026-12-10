@@ -1,5 +1,8 @@
 # FORM-20499: Exact Obstruction to Symmetric-Matrix Quadratic Compensated Compactness (Serre 2013, Problem #2 Preliminary Step)
 
+[![unsolved-science PR #4884](https://img.shields.io/badge/unsolved--science-PR%20%234884-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4884)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](SerreProblem2Obstruction.lean)
+
 This directory contains a complete, machine-checked refutation (in pure standalone Lean 4 `v4.36.0`, `Init`-only, zero external imports) and independent exact-rational Python verification of an exact obstruction to the preliminary step of **Problem #2** in:
 
 > **Denis Serre**, *Five open problems in compressible mathematical fluid dynamics*, Methods and Applications of Analysis **20**(2), 197–210 (2013). DOI: `10.4310/maa.2013.v20.n2.a6`.
