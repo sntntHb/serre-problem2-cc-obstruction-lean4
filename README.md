@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4884](https://img.shields.io/badge/unsolved--science-PR%20%234884-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4884)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](SerreProblem2Obstruction.lean)
+[![Verify Lean 4](https://github.com/sntntHb/serre-problem2-cc-obstruction-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/serre-problem2-cc-obstruction-lean4/actions/workflows/verify.yml)
 
 This directory contains a complete, machine-checked refutation (in pure standalone Lean 4 `v4.36.0`, `Init`-only, zero external imports) and independent exact-rational Python verification of an exact obstruction to the preliminary step of **Problem #2** in:
 
